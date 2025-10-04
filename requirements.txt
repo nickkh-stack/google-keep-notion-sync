@@ -1,0 +1,27 @@
+# Google Keep Integration
+gkeepapi>=0.15.0
+keyring>=24.0.0
+
+# Notion Integration
+notion-client>=2.0.0
+
+# Configuration and Utilities
+PyYAML>=6.0.0
+python-dotenv>=1.0.0
+
+# HTTP and API
+requests>=2.31.0
+
+# Date and Time
+python-dateutil>=2.8.0
+pytz>=2023.0
+
+# Logging and Monitoring
+colorlog>=6.8.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Security
+cryptography>=41.0.0

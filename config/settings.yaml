@@ -1,0 +1,13 @@
+google_keep:
+  email: "YOUR_GOOGLE_EMAIL"
+  password: "YOUR_GOOGLE_APP_PASSWORD"
+
+notion:
+  api_key: "YOUR_NOTION_API_KEY"
+  database_id: "YOUR_NOTION_DATABASE_ID"
+
+sync:
+  # Optional: Specify a label to sync only notes with this label.
+  # If left blank, all notes will be synced.
+  label: "ToNotion"
+
